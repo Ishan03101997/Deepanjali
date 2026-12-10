@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe3f0">
+  <title>Happy Birthday Deepanjali 🎀</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-decor" aria-hidden="true">
+    <span>💕</span><span>🎀</span><span>✨</span><span>💗</span><span>🧸</span>
+    <span>🌸</span><span>💖</span><span>⭐</span><span>🍓</span><span>💕</span>
+  </div>
+
+  <main class="page">
+    <div class="top-tag">A little birthday surprise <span>♡</span></div>
+
+    <section id="welcomeScreen" class="card screen">
+      <div class="mascot">🧸</div>
+      <div class="eyebrow">TODAY IS YOUR SPECIAL DAY</div>
+      <h1>Happy Birthday,<br><span>Deepanjali!</span> 🎂</h1>
+      <p class="intro">Sending you a pocketful of happiness, a sky full of wishes, and the biggest virtual hug! 💗</p>
+      <div class="cake">🎂 <span>🌷</span> 🎀</div>
+      <label class="field-label" for="nameInput">First, tell me your name 💌</label>
+      <input id="nameInput" type="text" maxlength="32" placeholder="Enter your name..." autocomplete="off">
+      <button id="continueBtn" class="primary-btn">Let's go! 💖</button>
+      <p id="nameError" class="error" aria-live="polite"></p>
+      <div class="tiny-note">Made with extra sprinkles of love ✨</div>
+    </section>
+
+    <section id="questionScreen" class="card screen hidden">
+      <div class="mascot">🐻🎀</div>
+      <div class="eyebrow">IMPORTANT QUESTION</div>
+      <h1 id="personalGreeting">Hey, beautiful! 💕</h1>
+      <p class="intro">I need you to answer honestly...</p>
+      <h2>How would you describe yourself?</h2>
+      <div class="choice-area" id="choiceArea">
+        <button id="uglyBtn" class="choice-btn no-btn">I am ugly 🥺</button>
+        <button id="beautifulBtn" class="choice-btn yes-btn">I am beautiful 😍</button>
+      </div>
+      <p id="funnyMessage" class="funny-message" aria-live="polite"></p>
+      <div class="tiny-note">P.S. There is only one correct answer 😌</div>
+    </section>
+
+    <section id="videoScreen" class="card screen hidden">
+      <div class="mascot">🥹💗</div>
+      <div class="eyebrow">YOU GOT IT RIGHT!</div>
+      <h1>Of course you are <span>beautiful!</span> 🌷</h1>
+      <p class="intro">And now... your little surprise. Press play when you're ready! 🎁</p>
+      <video id="birthdayVideo" controls playsinline preload="metadata">
+        <source src="deepanjali.mp4" type="video/mp4">
+        Sorry, your browser can't play this video.
+      </video>
+      <p class="closing">Keep smiling, birthday girl. You deserve all the lovely things. 💕</p>
+      <button id="replayBtn" class="secondary-btn">Watch the surprise again ↻</button>
+    </section>
+
+    <footer>♡ crafted with love &amp; a little pookie magic ♡</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
